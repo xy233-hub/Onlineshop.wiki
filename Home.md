@@ -1,102 +1,100 @@
-<html>
-<body>
-<!--StartFragment--><div data-zone-id="0" data-line-index="0" data-line="true" style="white-space: pre-wrap;"><h1 class="heading-h1">阶段性评审报告（上）</h1></div><div data-zone-id="0" data-line-index="1" data-line="true" style="white-space: pre-wrap;">**</div><div data-zone-id="0" data-line-index="2" data-line="true" style="white-space: pre-wrap;"><b>项目名称</b>：网上购物系统</div><div data-zone-id="0" data-line-index="3" data-line="true" style="white-space: pre-wrap;"><b>报告发布日期</b>：2025年10月8日 </div><div data-zone-id="0" data-line-index="4" data-line="true" style="white-space: pre-wrap;"><b>报告发布平台</b>：(https://github.com/xy233-hub/Onlineshop/wiki/_new)</div><div data-zone-id="0" data-line-index="5" data-line="true" style="white-space: pre-wrap;"><h2 class="heading-h2">一、项目总体计划</h2></div><ol start="1" style="margin: 0px; padding-left: 0px; list-style-position: inside;"><li class="temp-li number1" data-line="true" data-list="number1" data-ol-id="dhVRQEDB" data-start="1" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: decimal;"><b>迭代期划分</b>：</li></ol><div data-zone-id="0" data-line-index="7" data-line="true" style="white-space: pre-wrap;">项目总体分为 [X] 个迭代期，各迭代期计划时间如下：</div><ul style="margin: 0px; padding-left: 0px; list-style-position: inside;"><ul start="1" style="margin: 0px 0px 0px 24px; padding-left: 0px; list-style-position: inside;"><li class="temp-li bullet2" data-line="true" data-list="bullet2" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: circle;">第 1 迭代期：[YYYY 年 MM 月 DD 日] - [YYYY 年 MM 月 DD 日]（2 周）</li></ul></ul><ul style="margin: 0px; padding-left: 0px; list-style-position: inside;"><ul start="1" style="margin: 0px 0px 0px 24px; padding-left: 0px; list-style-position: inside;"><li class="temp-li bullet2" data-line="true" data-list="bullet2" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: circle;">第 2 迭代期：[YYYY 年 MM 月 DD 日] - [YYYY 年 MM 月 DD 日]（2 周）</li></ul></ul><ul style="margin: 0px; padding-left: 0px; list-style-position: inside;"><ul start="1" style="margin: 0px 0px 0px 24px; padding-left: 0px; list-style-position: inside;"><li class="temp-li bullet2" data-line="true" data-list="bullet2" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: circle;">...（依次列出所有迭代期，确保总周期覆盖项目全流程）</li></ul></ul><ol start="2" style="margin: 0px; padding-left: 0px; list-style-position: inside;"><li class="temp-li number1" data-line="true" data-list="number1" data-ol-id="kPZ0pPg8" data-start="2" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: decimal;"><b>当前项目进度</b>：</li></ol><ul style="margin: 0px; padding-left: 0px; list-style-position: inside;"><ul start="1" style="margin: 0px 0px 0px 24px; padding-left: 0px; list-style-position: inside;"><li class="temp-li bullet2" data-line="true" data-list="bullet2" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: circle;">进度百分比：[XX]%</li></ul></ul><ul style="margin: 0px; padding-left: 0px; list-style-position: inside;"><ul start="1" style="margin: 0px 0px 0px 24px; padding-left: 0px; list-style-position: inside;"><li class="temp-li bullet2" data-line="true" data-list="bullet2" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: circle;">估算依据：[需量化说明，如 “需求文档完成 100%（共 20 条需求，已确认 20 条）、核心模块代码开发完成 60%（共 5 个模块，3 个模块开发完毕）、设计文档完成 80%（共 10 份文档，8 份定稿）”]</li></ul></ul><div data-zone-id="0" data-line-index="14" data-line="true" style="white-space: pre-wrap;"><h2 class="heading-h2">二、项目当前迭代期定义</h2></div><div data-zone-id="0" data-line-index="15" data-line="true" style="white-space: pre-wrap;">当前迭代期为第 [X] 迭代期，起止日期：</div><ul start="1" style="margin: 0px; padding-left: 0px; list-style-position: inside;"><li class="temp-li bullet1" data-line="true" data-list="bullet1" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: disc;">开始日期：[YYYY 年 MM 月 DD 日]</li></ul><ul start="1" style="margin: 0px; padding-left: 0px; list-style-position: inside;"><li class="temp-li bullet1" data-line="true" data-list="bullet1" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: disc;">结束日期：[YYYY 年 MM 月 DD 日]（确保周期为 2 周，如 “2025 年 10 月 09 日 - 2025 年 10 月 22 日”）</li></ul><div data-zone-id="0" data-line-index="18" data-line="true" style="white-space: pre-wrap;"><h2 class="heading-h2">三、项目当前迭代目标定义</h2></div><div data-zone-id="0" data-line-index="19" data-line="true" style="white-space: pre-wrap;">（需具体、可度量，明确功能需求点或核心任务，示例如下）</div><ol start="1" style="margin: 0px; padding-left: 0px; list-style-position: inside;"><li class="temp-li number1" data-line="true" data-list="number1" data-ol-id="ltefxAVk" data-start="1" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: decimal;">完成 [XX 功能模块] 核心功能开发（如 “用户登录模块：支持手机号 + 验证码登录、密码重置功能”）；</li></ol><ol start="2" style="margin: 0px; padding-left: 0px; list-style-position: inside;"><li class="temp-li number1" data-line="true" data-list="number1" data-ol-id="mysVVbmJ" data-start="2" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: decimal;">输出 [XX 设计文档] 定稿版（如 “《数据库设计文档 V1.0》《前端 UI 设计规范 V1.0》”）；</li></ol><ol start="3" style="margin: 0px; padding-left: 0px; list-style-position: inside;"><li class="temp-li number1" data-line="true" data-list="number1" data-ol-id="f7yukYY3" data-start="3" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: decimal;">完成 [XX 原型] 可运行测试（如 “商品列表页前端原型，支持分页查询、条件筛选功能，可在浏览器正常预览”）；</li></ol><ol start="4" style="margin: 0px; padding-left: 0px; list-style-position: inside;"><li class="temp-li number1" data-line="true" data-list="number1" data-ol-id="ps2Ppf2K" data-start="4" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: decimal;">完成 [XX 技术调研] 并输出笔记（如 “Spring Boot 与 Redis 集成技术调研，包含 3 个核心场景的测试代码”）。</li></ol><div data-zone-id="0" data-line-index="24" data-line="true" style="white-space: pre-wrap;"><h2 class="heading-h2">四、当前迭代期的任务与成果物</h2></div><div data-zone-id="0" data-line-index="25" data-line="true" style="white-space: pre-wrap;"><h3 class="heading-h3">（一）任务计划（项目组共同制定）</h3></div><div data-zone-id="0" data-line-index="26" data-line="true" style="white-space: pre-wrap;">
-序号 | 任务名称 | 负责人 | 预计成果物（物理实体） | 计划完成时间
--- | -- | -- | -- | --
-1 | 用户登录模块代码开发 | [姓名 1] | 登录模块源代码（GitHub 仓库路径：XXX）、单元测试报告 | [YYYY-MM-DD]
-2 | 数据库设计文档编写 | [姓名 2] | 《数据库设计文档 V1.0》（PDF 版，存储路径：XXX） | [YYYY-MM-DD]
-3 | 商品列表页前端原型开发 | [姓名 3] | 前端原型 HTML/CSS/JS 文件（Gitee 仓库路径：XXX） | [YYYY-MM-DD]
-4 | Redis 集成技术调研 | [姓名 4] | 技术学习笔记（含测试代码，GitHub Wiki 路径：XXX） | [YYYY-MM-DD]
-... | （按需补充） | ... | ... | ...
+以下是完全符合标准Markdown语法的版本，确保标题层级、列表结构、链接格式均规范，可在任意支持Markdown的平台（如GitHub Wiki、Typora、语雀等）正常渲染：
 
-</div><div data-zone-id="0" data-line-index="29" data-line="true" style="white-space: pre-wrap;"><h2 class="heading-h2">五、阶段性评审 - 工作任务表填写说明</h2></div><ol start="1" style="margin: 0px; padding-left: 0px; list-style-position: inside;"><li class="temp-li number1" data-line="true" data-list="number1" data-ol-id="RMfYLIWf" data-start="1" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: decimal;"><b>填写平台</b>：钉钉课程群在线表格</li></ol><ol start="2" style="margin: 0px; padding-left: 0px; list-style-position: inside;"><li class="temp-li number1" data-line="true" data-list="number1" data-ol-id="RZedhGNw" data-start="2" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: decimal;"><b>填写时间节点</b>：</li></ol><ul style="margin: 0px; padding-left: 0px; list-style-position: inside;"><ul start="1" style="margin: 0px 0px 0px 24px; padding-left: 0px; list-style-position: inside;"><li class="temp-li bullet2" data-line="true" data-list="bullet2" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: circle;">评审课前 1 天 24 时前：完成 “已经完成的工作任务”“成果物地址” 列填写（需与本报告 “任务完成情况” 一致）；</li></ul></ul><ul style="margin: 0px; padding-left: 0px; list-style-position: inside;"><ul start="1" style="margin: 0px 0px 0px 24px; padding-left: 0px; list-style-position: inside;"><li class="temp-li bullet2" data-line="true" data-list="bullet2" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: circle;">评审课当天：完成 “教师评审意见” 列填写（同步教师反馈内容）。</li></ul></ul><ol start="3" style="margin: 0px; padding-left: 0px; list-style-position: inside;"><li class="temp-li number1" data-line="true" data-list="number1" data-ol-id="nqUKEUfe" data-start="3" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: decimal;"><b>填写要求</b>：</li></ol><ul style="margin: 0px; padding-left: 0px; list-style-position: inside;"><ul start="1" style="margin: 0px 0px 0px 24px; padding-left: 0px; list-style-position: inside;"><li class="temp-li bullet2" data-line="true" data-list="bullet2" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: circle;">工作任务：仅填写 100% 完成的个人任务，分条目（1.、2.…）描述，示例：“1. 开发用户登录模块的验证码发送接口，包含短信 API 调用逻辑；2. 编写《数据库设计文档》中用户表、订单表的字段定义”；</li></ul></ul><ul style="margin: 0px; padding-left: 0px; list-style-position: inside;"><ul start="1" style="margin: 0px 0px 0px 24px; padding-left: 0px; list-style-position: inside;"><li class="temp-li bullet2" data-line="true" data-list="bullet2" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: circle;">成果物地址：需为 GitHub/Gitee 的公网可访问地址（确保无权限限制），示例：“1. GitHub：<a href="https://github.com/xxx/xxx/login/sms-send.java" linkid="b2Oc387wgP" target="_blank" rel="noopener noreferrer">https://github.com/xxx/xxx/login/sms-send.java</a>；2. Gitee：<a href="https://gitee.com/xxx/xxx/docs/db-design.md" linkid="3ZAseCtntC" target="_blank" rel="noopener noreferrer">https://gitee.com/xxx/xxx/docs/db-design.md</a>”；</li></ul></ul><ul style="margin: 0px; padding-left: 0px; list-style-position: inside;"><ul start="1" style="margin: 0px 0px 0px 24px; padding-left: 0px; list-style-position: inside;"><li class="temp-li bullet2" data-line="true" data-list="bullet2" style="line-height: 1.6; margin-top: 0px; margin-bottom: 0px; padding-left: 0px; display: list-item; list-style-type: circle;">任务类型：可包含开发（代码编写、原型开发）、设计（文档编写、UI 设计）、评审（主讲评审报告、组织内部评审）等，需具体描述任务内容。</li></ul></ul><div data-zone-id="0" data-line-index="38" data-line="true" style="white-space: pre-wrap;"></div><!--EndFragment-->
-</body>
-</html>阶段性评审报告（上）
-**
-项目名称：[填写项目全称，如 “XX 系统开发项目”]
-报告发布日期：[填写报告完成日期，格式：YYYY 年 MM 月 DD 日]
-报告发布平台：[填写项目组共有 wiki 平台地址，如 “XX 项目 GitHub Wiki”]
-一、项目总体计划
-迭代期划分：
-项目总体分为 [X] 个迭代期，各迭代期计划时间如下：
-第 1 迭代期：[YYYY 年 MM 月 DD 日] - [YYYY 年 MM 月 DD 日]（2 周）
-第 2 迭代期：[YYYY 年 MM 月 DD 日] - [YYYY 年 MM 月 DD 日]（2 周）
-...（依次列出所有迭代期，确保总周期覆盖项目全流程）
-当前项目进度：
-进度百分比：[XX]%
-估算依据：[需量化说明，如 “需求文档完成 100%（共 20 条需求，已确认 20 条）、核心模块代码开发完成 60%（共 5 个模块，3 个模块开发完毕）、设计文档完成 80%（共 10 份文档，8 份定稿）”]
-二、项目当前迭代期定义
-当前迭代期为第 [X] 迭代期，起止日期：
-开始日期：[YYYY 年 MM 月 DD 日]
-结束日期：[YYYY 年 MM 月 DD 日]（确保周期为 2 周，如 “2025 年 10 月 09 日 - 2025 年 10 月 22 日”）
-三、项目当前迭代目标定义
-（需具体、可度量，明确功能需求点或核心任务，示例如下）
-完成 [XX 功能模块] 核心功能开发（如 “用户登录模块：支持手机号 + 验证码登录、密码重置功能”）；
-输出 [XX 设计文档] 定稿版（如 “《数据库设计文档 V1.0》《前端 UI 设计规范 V1.0》”）；
-完成 [XX 原型] 可运行测试（如 “商品列表页前端原型，支持分页查询、条件筛选功能，可在浏览器正常预览”）；
-完成 [XX 技术调研] 并输出笔记（如 “Spring Boot 与 Redis 集成技术调研，包含 3 个核心场景的测试代码”）。
-四、当前迭代期的任务与成果物
-（一）任务计划（项目组共同制定）
-序号
-任务名称
-负责人
-预计成果物（物理实体）
-计划完成时间
-1
-用户登录模块代码开发
-[姓名 1]
-登录模块源代码（GitHub 仓库路径：XXX）、单元测试报告
-[YYYY-MM-DD]
-2
-数据库设计文档编写
-[姓名 2]
-《数据库设计文档 V1.0》（PDF 版，存储路径：XXX）
-[YYYY-MM-DD]
-3
-商品列表页前端原型开发
-[姓名 3]
-前端原型 HTML/CSS/JS 文件（Gitee 仓库路径：XXX）
-[YYYY-MM-DD]
-4
-Redis 集成技术调研
-[姓名 4]
-技术学习笔记（含测试代码，GitHub Wiki 路径：XXX）
-[YYYY-MM-DD]
-...
-（按需补充）
-...
-...
-...
+# 阶段性评审报告（上）
 
-（二）任务完成情况（项目组成员个人报告汇总）
-序号
-任务名称
-负责人
-实际完成情况
-成果物地址（公网可访问）
-1
-用户登录模块代码开发
-[姓名 1]
-100% 完成，已实现手机号 + 验证码登录、密码重置功能，单元测试通过率 100%
-GitHub：[https://github.com](https://github.com/xxx/xxx/tree/login-module)[/xxx/](https://github.com/xxx/xxx/tree/login-module)[xxx/t](https://github.com/xxx/xxx/tree/login-module)[ree/l](https://github.com/xxx/xxx/tree/login-module)[ogin-](https://github.com/xxx/xxx/tree/login-module)[modul](https://github.com/xxx/xxx/tree/login-module)[e](https://github.com/xxx/xxx/tree/login-module)
-2
-数据库设计文档编写
-[姓名 2]
-100% 完成，文档已通过项目组内部评审，定稿为 V1.0
-Gitee：[https://gitee.com/x](https://gitee.com/xxx/xxx/docs/)[xx/xx](https://gitee.com/xxx/xxx/docs/)[x/doc](https://gitee.com/xxx/xxx/docs/)[s/](https://gitee.com/xxx/xxx/docs/)数据库设计 V1.0.pdf
-3
-商品列表页前端原型开发
-[姓名 3]
-100% 完成，原型支持分页（每页 10 条）、条件筛选（按商品名称 / 价格），浏览器预览正常
-GitHub：[https://github.com/xx](https://github.com/xxx/xxx/prototype/goods-list.html)[x/xxx](https://github.com/xxx/xxx/prototype/goods-list.html)[/prot](https://github.com/xxx/xxx/prototype/goods-list.html)[otype](https://github.com/xxx/xxx/prototype/goods-list.html)[/good](https://github.com/xxx/xxx/prototype/goods-list.html)[s-lis](https://github.com/xxx/xxx/prototype/goods-list.html)[t.htm](https://github.com/xxx/xxx/prototype/goods-list.html)[l](https://github.com/xxx/xxx/prototype/goods-list.html)
-4
-Redis 集成技术调研
-[姓名 4]
-100% 完成，笔记包含 3 个场景（缓存用户信息、秒杀库存扣减、热点数据查询）及测试代码
-GitHub Wiki：[https://github.com/xx](https://github.com/xxx/xxx/wiki/Redis)[x/xxx](https://github.com/xxx/xxx/wiki/Redis)[/wiki](https://github.com/xxx/xxx/wiki/Redis)[/Redi](https://github.com/xxx/xxx/wiki/Redis)[s](https://github.com/xxx/xxx/wiki/Redis)集成调研笔记
-...
-（按需补充）
-...
-...（未完成需说明原因，如 “进度 50%，因 XX 依赖未到位，计划下期迭代完成”）
-...
+**项目名称**：网上购物系统开发项目  
+**报告发布日期**：2025年10月09日（第一次迭代完成后，评审课前1天）  
+**报告发布平台**：[填写项目组共有wiki平台地址，如“网上购物系统GitHub Wiki”]  
 
+
+## 一、项目总体计划
+1. 迭代期划分（共2个迭代，总周期约6周）：  
+   - 第1迭代期：2025年09月18日 - 2025年10月08日（核心任务：完成需求文档/数据库设计定稿，及前后端全量代码开发，已100%完成）  
+   - 第2迭代期：2025年10月09日 - 2025年10月29日（核心任务：系统功能测试、Bug修复、用户体验优化，及最终部署上线，待启动）  
+
+2. 当前项目进度：  
+   - 进度百分比：50%  
+   - 估算依据：项目核心实施阶段（前后端代码开发+基础文档定稿）已完成，占总任务量50%；剩余50%为测试与部署，待第二次迭代执行。  
+
+
+## 二、项目当前迭代期定义（第1迭代期，已完成）
+- 迭代起止日期：2025年09月18日 - 2025年10月08日（共21天）  
+- 迭代完成状态：100%完成，所有计划任务通过项目组内部验收，成果物已归档至指定仓库。  
+
+
+## 三、项目当前迭代目标定义（第1迭代期）
+1. 文档定稿：完成《需求文档V1.0》《数据库设计文档V1.0》，覆盖商品、卖家、购买意向3大核心模块，明确业务规则与数据结构；  
+2. 前端开发：完成6个核心页面（首页、商品列表/详情页、卖家登录/商品管理页、购买意向提交页），实现基础交互与多浏览器适配；  
+3. 后端开发：完成4个控制器全量接口开发（共12个核心接口），功能匹配需求，单元测试通过率100%：  
+   - 后端1人（负责人：[姓名4]）：商品控制器（ProductController）、购买意向管理控制器（PurchaseIntentController）；  
+   - 后端2人（负责人：[姓名5]）：卖家商品管理控制器（SellerProductController）、卖家账户控制器（SellerAuthController）。  
+
+
+## 四、当前迭代期的任务与成果物
+### （一）任务计划（项目组共同制定，已全部完成）
+1. 任务1：  
+   任务名称：《需求文档V1.0》编写与定稿  
+   负责人：[姓名1]  
+   预计成果物（物理实体）：PDF版需求文档（含3大模块、28条需求清单、6张用例图）  
+   计划完成时间：2025-09-25  
+   实际完成时间：2025-09-25  
+
+2. 任务2：  
+   任务名称：《数据库设计文档V1.0》编写与定稿  
+   负责人：[姓名2]  
+   预计成果物（物理实体）：PDF版设计文档（含7张核心表、字段约束、表关系图、3个索引设计）  
+   计划完成时间：2025-09-30  
+   实际完成时间：2025-09-30  
+
+3. 任务3：  
+   任务名称：前端6个核心页面开发  
+   负责人：[姓名3]  
+   预计成果物（物理实体）：前端代码文件（HTML/CSS/JS/Vue组件）+ 适配测试报告（Chrome/Edge/Firefox）  
+   计划完成时间：2025-10-05  
+   实际完成时间：2025-10-04  
+
+4. 任务4：  
+   任务名称：商品+购买意向控制器开发  
+   负责人：[姓名4]  
+   预计成果物（物理实体）：后端源代码（2个控制器）+ 单元测试报告（18个用例，通过率100%）  
+   计划完成时间：2025-10-06  
+   实际完成时间：2025-10-06  
+
+5. 任务5：  
+   任务名称：卖家商品管理+账户控制器开发  
+   负责人：[姓名5]  
+   预计成果物（物理实体）：后端源代码（2个控制器）+ 单元测试报告（22个用例，通过率100%）  
+   计划完成时间：2025-10-08  
+   实际完成时间：2025-10-08  
+
+
+### （二）任务完成情况（成果物可公网访问）
+1. 任务1：  
+   任务名称：《需求文档V1.0》编写与定稿  
+   负责人：[姓名1]  
+   实际完成细节：覆盖商品展示/购买、卖家管理、意向处理全流程，9月25日通过5人组评审，无异议定稿  
+   成果物地址（公网链接）：[Gitee - 需求文档V1.0.pdf](https://gitee.com/xxx/online-shopping/docs/需求文档V1.0.pdf)  
+
+2. 任务2：  
+   任务名称：《数据库设计文档V1.0》编写与定稿  
+   负责人：[姓名2]  
+   实际完成细节：包含product（商品表）、seller（卖家表）、purchase_intent（意向表）等7张表，字段类型/长度/约束明确  
+   成果物地址（公网链接）：[Gitee - 数据库设计V1.0.pdf](https://gitee.com/xxx/online-shopping/docs/数据库设计V1.0.pdf)  
+
+3. 任务3：  
+   任务名称：前端6个核心页面开发  
+   负责人：[姓名3]  
+   实际完成细节：首页支持商品分类导航，商品详情页显示库存/价格，卖家页支持商品上下架，适配3大浏览器无异常  
+   成果物地址（公网链接）：[GitHub - 前端代码仓库v1.0](https://github.com/xxx/online-shopping-frontend/tree/v1.0)（含所有页面文件及测试报告）  
+
+4. 任务4：  
+   任务名称：商品+购买意向控制器开发  
+   负责人：[姓名4]  
+   实际完成细节：实现接口：/api/product/list（商品列表）、/api/product/detail（详情）、/api/purchase/submit（意向提交）等6个接口，测试用例全通过  
+   成果物地址（公网链接）：[GitHub - 后端控制器仓库v1.0（商品+意向）](https://github.com/xxx/online-shopping-backend/tree/v1.0/controller)（含ProductController.java、PurchaseIntentController.java及测试类）  
+
+5. 任务5：  
+   任务名称：卖家商品管理+账户控制器开发  
+   负责人：[姓名5]  
+   实际完成细节：实现接口：/api/seller/login（登录）、/api/seller/product/add（商品发布）、/api/seller/product/freeze（冻结）等6个接口，测试用例全通过  
+   成果物地址（公网链接）：[GitHub - 后端控制器仓库v1.0（卖家）](https://github.com/xxx/online-shopping-backend/tree/v1.0/controller)（含SellerProductController.java、SellerAuthController.java及测试类）
