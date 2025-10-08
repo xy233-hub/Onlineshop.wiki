@@ -72,28 +72,27 @@
    任务名称：《需求文档V1.0》编写与定稿  
    负责人：[姓名1]  
    实际完成细节：覆盖商品展示/购买、卖家管理、意向处理全流程，9月25日通过5人组评审，无异议定稿  
-   成果物地址（公网链接）：[Gitee - 需求文档V1.0.pdf](https://gitee.com/xxx/online-shopping/docs/需求文档V1.0.pdf)  
+   成果物地址（公网链接）：[Github - 需求文档V1.0.pdf](https://github.com/xy233-hub/Onlineshop/tree/gyx)  
 
 2. 任务2：  
    任务名称：《数据库设计文档V1.0》编写与定稿  
    负责人：[姓名2]  
    实际完成细节：包含product（商品表）、seller（卖家表）、purchase_intent（意向表）等7张表，字段类型/长度/约束明确  
-   成果物地址（公网链接）：[Gitee - 数据库设计V1.0.pdf](https://gitee.com/xxx/online-shopping/docs/数据库设计V1.0.pdf)  
+   成果物地址（公网链接）：[Github - 数据库设计V1.0.pdf](https://github.com/xy233-hub/Onlineshop/tree/jp)  
 
 3. 任务3：  
    任务名称：前端6个核心页面开发  
    负责人：[姓名3]  
    实际完成细节：首页支持商品分类导航，商品详情页显示库存/价格，卖家页支持商品上下架，适配3大浏览器无异常  
-   成果物地址（公网链接）：[GitHub - 前端代码仓库v1.0](https://github.com/xxx/online-shopping-frontend/tree/v1.0)（含所有页面文件及测试报告）  
+   成果物地址（公网链接）：[GitHub - 前端代码仓库v1.0](https://github.com/xy233-hub/Onlineshop/tree/wdh)  
 
 4. 任务4：  
    任务名称：商品+购买意向控制器开发  
    负责人：[姓名4]  
    实际完成细节：实现接口：/api/product/list（商品列表）、/api/product/detail（详情）、/api/purchase/submit（意向提交）等6个接口，测试用例全通过  
-   成果物地址（公网链接）：[GitHub - 后端控制器仓库v1.0（商品+意向）](https://github.com/xxx/online-shopping-backend/tree/v1.0/controller)（含ProductController.java、PurchaseIntentController.java及测试类）  
-
+   成果物地址（公网链接）：[GitHub - 后端控制器仓库v1.0（商品+意向）](https://github.com/xy233-hub/Onlineshop/tree/mk)
 5. 任务5：  
    任务名称：卖家商品管理+账户控制器开发  
    负责人：[姓名5]  
    实际完成细节：实现接口：/api/seller/login（登录）、/api/seller/product/add（商品发布）、/api/seller/product/freeze（冻结）等6个接口，测试用例全通过  
-   成果物地址（公网链接）：[GitHub - 后端控制器仓库v1.0（卖家）](https://github.com/xxx/online-shopping-backend/tree/v1.0/controller)（含SellerProductController.java、SellerAuthController.java及测试类）
+   成果物地址（公网链接）：[GitHub - 后端控制器仓库v1.0（卖家）](https://github.com/xy233-hub/Onlineshop/tree/txl)
